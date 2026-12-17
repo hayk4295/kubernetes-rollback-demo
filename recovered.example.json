@@ -1,0 +1,18 @@
+{
+  "namespace": "sandbox",
+  "deployment": "checkout",
+  "snapshot": {
+    "revision": 8,
+    "image": "registry.example.invalid/checkout@sha256:5555555555555555555555555555555555555555555555555555555555555555",
+    "desired": 3,
+    "updated": 3,
+    "ready": 3,
+    "available": 3,
+    "generation": 13,
+    "observed_generation": 13,
+    "progress": "complete",
+    "paused": false,
+    "smoke": "pass"
+  },
+  "history": []
+}

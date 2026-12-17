@@ -1,0 +1,37 @@
+{
+  "namespace": "sandbox",
+  "deployment": "checkout",
+  "snapshot": {
+    "revision": 7,
+    "image": "registry.example.invalid/checkout@sha256:7777777777777777777777777777777777777777777777777777777777777777",
+    "desired": 3,
+    "updated": 3,
+    "ready": 2,
+    "available": 2,
+    "generation": 12,
+    "observed_generation": 12,
+    "progress": "deadline-exceeded",
+    "paused": false,
+    "smoke": "fail"
+  },
+  "history": [
+    {
+      "revision": 5,
+      "image": "registry.example.invalid/checkout@sha256:5555555555555555555555555555555555555555555555555555555555555555",
+      "known_good": true,
+      "compatible": true
+    },
+    {
+      "revision": 6,
+      "image": "registry.example.invalid/checkout@sha256:6666666666666666666666666666666666666666666666666666666666666666",
+      "known_good": true,
+      "compatible": false
+    },
+    {
+      "revision": 4,
+      "image": "registry.example.invalid/checkout@sha256:4444444444444444444444444444444444444444444444444444444444444444",
+      "known_good": false,
+      "compatible": true
+    }
+  ]
+}
